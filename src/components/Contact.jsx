@@ -90,7 +90,6 @@ const Contact = () => {
                 <label className="text-[10px] font-black uppercase tracking-[0.4em] text-primary/60 block ml-1">Your Message</label>
                 <textarea 
                   rows="3"
-                  placeholder="Hello, I'd like to talk about..."
                   className="w-full bg-transparent border-b border-white/10 py-4 text-white focus:outline-none focus:border-primary transition-all font-bold text-lg resize-none placeholder:text-white/10"
                 ></textarea>
               </div>
