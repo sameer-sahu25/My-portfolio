@@ -24,7 +24,7 @@ export const projects = [
     tech: ["React", "Node.js", "Python", "Scikit-learn", "FastAPI", "PostgreSQL"],
     github: "https://github.com/sameer-sahu25/smart-inbox-guard",
     demo: "https://spamai.netlify.app/",
-    image: "/spamguard.png.png",
+    image: "/spamguard.png",
   },
   {
     title: "Jabalpur Stays",
