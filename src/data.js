@@ -1,5 +1,5 @@
 export const personalInfo = {
-  name: "Sameer Sahu",
+  name: "SAMEER SAHU",
   role: "Full-Stack Developer",
   tagline: "Building polished web experiences and practical AI/ML tools.",
   about: "I build full-stack web applications and developer tools that solve real problems. I specialize in crafting responsive, accessible frontends with React and Tailwind CSS, designing RESTful APIs with Node.js and PostgreSQL, and exploring applied ML for practical features like security and data visualization.",
@@ -32,7 +32,7 @@ export const projects = [
     tech: ["React", "Express", "PostgreSQL", "Drizzle ORM", "Tailwind CSS"],
     github: "https://github.com/sameer-sahu25/jabalpur-stays",
     demo: "https://jabalpur-stays.vercel.app", // Example link
-    image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1000&auto=format&fit=crop", // Placeholder
+    image: "jabalpur.png.png", // Placeholder
   },
   {
     title: "Jordan Landing Page",

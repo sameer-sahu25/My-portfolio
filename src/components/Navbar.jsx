@@ -32,7 +32,7 @@ const Navbar = () => {
             animate={{ opacity: 1, x: 0 }}
             className="text-2xl font-black tracking-tighter"
           >
-            SAMEER<span className="text-primary">.</span>
+            SAMEER SAHU<span className="text-primary">.</span>
           </motion.div>
 
           {/* Desktop Nav */}
