@@ -72,7 +72,7 @@ const Hero = () => {
                   "{personalInfo.tagline.replace('.', '')}, it's how it makes you feel."
                 </p>
                 <div className="absolute right-0 bottom-0 border border-primary/60 rounded-full px-4 md:px-6 py-1 md:py-2 rotate-3 hidden sm:block">
-                  <span className="text-xs md:text-sm font-bold tracking-widest text-primary">2021 - 2026</span>
+                  <span className="text-xs md:text-sm font-bold tracking-widest text-primary">2025 - 2026</span>
                 </div>
              </div>
           </div>

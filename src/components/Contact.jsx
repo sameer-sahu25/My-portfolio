@@ -74,7 +74,6 @@ const Contact = () => {
                 <label className="text-[10px] font-black uppercase tracking-[0.4em] text-primary/60 block ml-1">Full Name</label>
                 <input 
                   type="text" 
-                  placeholder="John Doe"
                   className="w-full bg-transparent border-b border-white/10 py-4 text-white focus:outline-none focus:border-primary transition-all font-bold text-lg placeholder:text-white/10"
                 />
               </div>
@@ -83,7 +82,6 @@ const Contact = () => {
                 <label className="text-[10px] font-black uppercase tracking-[0.4em] text-primary/60 block ml-1">Email Address</label>
                 <input 
                   type="email" 
-                  placeholder="john@example.com"
                   className="w-full bg-transparent border-b border-white/10 py-4 text-white focus:outline-none focus:border-primary transition-all font-bold text-lg placeholder:text-white/10"
                 />
               </div>
