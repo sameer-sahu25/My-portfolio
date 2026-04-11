@@ -22,7 +22,7 @@ const About = () => {
                 Me
                </span>
             </div>
-            
+
             <div className="mt-12 md:mt-20 relative max-w-md">
                <p className="text-xl md:text-2xl font-handwriting text-white/60 leading-relaxed italic">
                  "Every design tells a story, let's create yours."

@@ -30,9 +30,12 @@ const Navbar = () => {
           <motion.div 
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
-            className="text-2xl font-black tracking-tighter"
+            className="flex items-center gap-2"
           >
-            SAMEER SAHU<span className="text-primary">.</span>
+            <img src="/profile-logo.jpg" alt="Logo" className="w-8 h-8 rounded-lg" />
+            <div className="text-2xl font-black tracking-tighter">
+              SAMEER SAHU<span className="text-primary">.</span>
+            </div>
           </motion.div>
 
           {/* Desktop Nav */}
