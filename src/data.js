@@ -40,7 +40,7 @@ export const projects = [
     tech: ["React", "Vite", "Tailwind CSS", "Framer Motion"],
     github: "https://github.com/sameer-sahu25/Jordan-landing-page",
     demo: "https://jordan-landing.netlify.app", // Example link
-    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop", // Placeholder
+    image: "jabalpur.png.png", // Placeholder
   },
   {
     title: "Note Maker",
