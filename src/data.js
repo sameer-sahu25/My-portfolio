@@ -11,10 +11,10 @@ export const personalInfo = {
 };
 
 export const skills = {
-  frontend: ["React", "Tailwind CSS", "Vite", "JavaScript", "Framer Motion", "Lucide Icons", "Shadcn UI", "Radix UI"],
-  backend: ["Node.js", "Express", "PostgreSQL", "Drizzle ORM", "Sequelize", "JWT", "RESTful APIs", "Zod"],
+  frontend: ["React", "Tailwind CSS", "Vite", "JavaScript", "Radix UI"],
+  backend: ["Node.js", "Express", "PostgreSQL", "Sequelize", "JWT", "RESTful APIs"],
   ml: ["Python", "Scikit-learn", "FastAPI", "Neural Networks", "Data Visualization"],
-  tools: ["Git", "GitHub", "Postman", "Netlify", "Vercel", "Render", "Neon DB"],
+  tools: ["Git", "GitHub", "Netlify", "Vercel", "Render", "Neon DB"],
 };
 
 export const projects = [
