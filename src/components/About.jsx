@@ -66,7 +66,7 @@ const About = () => {
               <div>
                 <h3 className="text-xs font-bold uppercase tracking-[0.4em] text-primary mb-6">Experience</h3>
                 <ul className="text-xs text-white/60 leading-loose font-bold uppercase space-y-2">
-                  <li>2+ Years Professional Dev</li>
+                  <li>1 Year Professional Dev</li>
                   <li>Multiple Production Apps</li>
                   <li>Agile Team Collaboration</li>
                   <li>CI/CD & Cloud Deployment</li>
